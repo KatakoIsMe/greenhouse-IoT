@@ -1,0 +1,41 @@
+# This stack is running through Docker Compose and managed by Portainer
+
+version: "3.8"
+
+services:
+  mongodb:
+    image: mongo:4.4
+    container_name: mongodb
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME="USERNAME"
+      - MONGO_INITDB_ROOT_PASSWORD="PASSWORD"
+    ports:
+      - "27017:27017"
+    volumes:
+      - /home/mardamar/mongodb/data:/data/db
+    command: --wiredTigerCacheSizeGB 1
+
+    deploy:
+      resources:
+        limits:
+          memory: 1500M
+        reservations:
+          memory: 500M
+    restart: unless-stopped
+
+  mongo-express:
+    image: mongo-express:latest
+    container_name: mongo_express
+    environment:
+      - ME_CONFIG_MONGODB_URL="MONGODB_URL"
+      - ME_CONFIG_BASICAUTH_USERNAME="USERNAME"
+      - ME_CONFIG_BASICAUTH_PASSWORD="PASSWORD"
+    ports:
+      - "8083:8081"
+    deploy:
+      resources:
+        limits:
+          memory: 300M
+    restart: unless-stopped
+    depends_on:
+      - mongodb

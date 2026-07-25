@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "Muhammad Adya Damara",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 9.6, "left": 100.84, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -20.5, "left": -48.2, "attrs": {} },
+    { "type": "wokwi-relay-module", "id": "relay1", "top": 259.4, "left": 240, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:2", "relay1:IN", "green", [ "h9.6", "v9.6" ] ],
+    [ "esp:5V", "relay1:VCC", "red", [ "h-9.45", "v57.6", "h0", "v9.6" ] ],
+    [ "esp:GND.1", "relay1:GND", "black", [ "h-28.65", "v124.8" ] ],
+    [ "pot1:VCC", "esp:3V3", "red", [ "v19.2", "h76", "v-28.8" ] ],
+    [ "pot1:SIG", "esp:34", "green", [ "v28.8", "h-0.4" ] ],
+    [ "pot1:GND", "esp:GND.1", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
