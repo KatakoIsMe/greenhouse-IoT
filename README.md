@@ -45,7 +45,7 @@ graph TD
     LocaTunnel -->|HTTPS| Client["👨‍💻 Client Browser (Lecturer/User)"]
 ```
 
-##Key Features
+## Key Features
 * **Closed-Loop Automation:** The backend dynamically evaluates incoming MQTT data; if the temperature exceeds 30°C and soil moisture drops below 40%, the backend automatically triggers the water pump relay.
 * **Manual Override:** A secure REST API endpoint allows users to toggle the physical relay directly from the web dashboard.
 * **Real-Time Telemetry:** Socket.io pushes sensor readings from the ESP32s to the React frontend instantly.
@@ -60,7 +60,7 @@ graph TD
 | **Potentiometer** | Simulated soil moisture sensor | Node 2 |
 | **5V Relay** | Actuator for the water pump | Node 2 |
 
-## 🚀 Quick Start / Deployment
+## Quick Start / Deployment
 
 ### 1. Database & Broker
 Ensure Docker and Mosquitto are installed on the host.
