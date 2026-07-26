@@ -42,7 +42,7 @@ graph TD
     NodeJS <-->|Socket.io / Axios| NgrokHTTP
     NgrokHTTP <-->|Real-time Data & Overrides| Vite
     Vite <-->|Serve Dashboard| LocaTunnel
-    LocaTunnel -->|HTTPS| Client["💻 Client Browserr/User)"]
+    LocaTunnel -->|HTTPS| Client["Client Browser (User)"]
 ```
 
 ## Key Features
