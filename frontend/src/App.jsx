@@ -3,8 +3,7 @@ import io from 'socket.io-client';
 import axios from 'axios';
 import { Thermometer, Droplets, Sun, Sprout, Power, TerminalSquare } from 'lucide-react';
 
-// UBAH INI: IP Tailscale atau Lokal Ubuntu Anda
-const BACKEND_URL = 'https://acid-zap-dictator.ngrok-free.dev'; 
+const BACKEND_URL = 'BACKEND_URL'; 
 
 function App() {
   const [envData, setEnvData] = useState({ temp: 0, hum: 0, light: 0 });
@@ -61,13 +60,13 @@ function App() {
       
         <div className="watermark-dropdown-container">
           <div className="watermark-name">
-            Muhammad Adya Damara <span>&#9662;</span>
+            "Your_Name" <span>&#9662;</span>
           </div>
           <div className="dropdown-content">
-            <div className="dropdown-text">adyadamara@gmail.com</div>
-            <a href="https://linkedin.com/in/adyadamara" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://instagram.com/_damaraaaa" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://github.com/KatakoIsMe" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <div className="dropdown-text">your_email@email.com</div>
+            <a href="https://linkedin.com/in/Your_Linkedin_Profile" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://instagram.com/Your_Insta_Profile" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://github.com/Your_GitHub_Profile" target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
         </div>
 
