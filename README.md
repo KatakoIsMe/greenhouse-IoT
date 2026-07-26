@@ -1,6 +1,8 @@
 # greenhouse-IoT
 A full-stack IoT monitoring system me and my group project made. This whole system is a simulated physical hardware (ESP32 via Wokwi) connected to a server infrastructure, featuring a custom brutalist web dashboard for real-time data visualization and manual actuator overrides.
 
+https://uas-iot.serveousercontent.com/
+
 ## System Architecture
 
 The system utilizes a multi-node, distributed architecture managed by a centralized Node.js brain.
