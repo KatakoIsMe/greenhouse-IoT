@@ -51,7 +51,7 @@ graph TD
 * **Real-Time Telemetry:** Socket.io pushes sensor readings from the ESP32s to the React frontend instantly.
 * **Crash-Resilient DB:** MongoDB deployed via Docker with strict RAM caps (`--wiredTigerCacheSizeGB 0.25`) to ensure stability on constrained host hardware.
 
-## Hardwares (Well, as in, firmware in Wokwik)
+## Hardwares (Well, as in firmware in Wokwik)
 | Component | Function / Assignment | Node |
 | :--- | :--- | :--- |
 | **ESP32** | Main Microcontroller (x2) | Node 1 & 2 |
